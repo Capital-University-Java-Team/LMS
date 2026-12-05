@@ -1,7 +1,14 @@
- import { CopyStatus as BaseCopyStatus, MemberStatus as BaseMemberStatus } from "./enums";
+export const CopyStatus = {
+  AVAILABLE: "AVAILABLE",
+  RESERVED: "RESERVED",
+  BORROWED: "BORROWED",
+};
 
-export const CopyStatus = BaseCopyStatus;
-export const MemberStatus = BaseMemberStatus;
+export const MemberStatus = {
+  ACTIVE: "ACTIVE",
+  SUSPENDED: "SUSPENDED",
+  PENDING_SUSPENSION: "PENDING_SUSPENSION",
+};
 
 export const LoanStatus = {
   PENDING: "PENDING",
